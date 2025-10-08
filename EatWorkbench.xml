@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>
+            Defs/ThingDef[
+                defName="SimpleResearchBench" or
+                defName="TableSculpting" or
+                defName="HandTailoringBench" or
+                defName="ElectricTailoringBench" or
+                defName="FueledSmithy" or
+                defName="ElectricSmithy" or
+                defName="TableMachining" or
+                defName="ElectricStove" or
+                defName="FueledStove" or
+                defName="TableStonecutter" or
+                defName="Brewery" or
+                defName="DrugLab" or
+                defName="ElectricSmelter" or
+                defName="FabricationBench" or
+                defName="HiTechResearchBench" or
+                defName="TableButcher"
+            ]
+        </xpath>
+        <value>
+            <surfaceType>Eat</surfaceType>
+        </value>
+    </Operation>
+</Patch>
